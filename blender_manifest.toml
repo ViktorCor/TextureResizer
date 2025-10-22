@@ -1,0 +1,19 @@
+schema_version = "1.0.0"
+
+id = "texture_resizer"
+version = "1.0.1"
+name = "Texture Resize (per active object)"
+tagline = "Find & resize images used by the active object's materials. Only downsizes if larger."
+maintainer = "Viktor Kom <viktorcor@gmail.com>"
+type = "add-on"
+
+tags = ["Material", "Texture", "Image"]
+
+blender_version_min = "4.0.0"
+
+license = [
+  "SPDX:GPL-2.0-or-later",
+]
+
+website = "https://github.com/ViktorCor"
+
